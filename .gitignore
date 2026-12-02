@@ -3,3 +3,8 @@
 .direnv/
 __pycache__/
 *.py[cod]
+
+.env
+/days/day*/input.txt
+/days/day*/part[12].html
+/days/day*/part[12]-example-*.txt
