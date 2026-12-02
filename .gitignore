@@ -1,0 +1,5 @@
+.venv/
+.devbox/
+.direnv/
+__pycache__/
+*.py[cod]
