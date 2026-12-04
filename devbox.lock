@@ -5,115 +5,50 @@
       "last_modified": "2026-12-01T01:59:09Z",
       "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd?lastModified=1796090349&narHash=sha256-5srci57zsJ5GoJXaLjCpxTUI%2FD8FJTt%2BuDCcC4gMcC0%3D"
     },
-    "python314Packages.ipython@latest": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#python314Packages.ipython",
-      "source": "devbox-search",
-      "version": "9.16.1",
-      "systems": {
-        "aarch64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/xgc5n690z74far9586i2szxkzxlnm496-python3.14-ipython-9.16.1",
-              "default": true
-            },
-            {
-              "name": "man",
-              "path": "/nix/store/da9ylcix402k8vjdcrn285n4kmxbl3pg-python3.14-ipython-9.16.1-man",
-              "default": true
-            },
-            {
-              "name": "dist",
-              "path": "/nix/store/fi997kyzk6qanh7fkybhpsgcmxw18dgx-python3.14-ipython-9.16.1-dist"
-            }
-          ],
-          "store_path": "/nix/store/xgc5n690z74far9586i2szxkzxlnm496-python3.14-ipython-9.16.1"
-        },
-        "aarch64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/1lcy659adcg7chwq53im9lh7lhkn0w9f-python3.14-ipython-9.16.1",
-              "default": true
-            },
-            {
-              "name": "man",
-              "path": "/nix/store/dysbzp1wg2nbg2iqvd1vj4v701p6xh8c-python3.14-ipython-9.16.1-man",
-              "default": true
-            },
-            {
-              "name": "dist",
-              "path": "/nix/store/xmxwq1a2xy17k3ds7vrpsd0nq1l6fzl0-python3.14-ipython-9.16.1-dist"
-            }
-          ],
-          "store_path": "/nix/store/1lcy659adcg7chwq53im9lh7lhkn0w9f-python3.14-ipython-9.16.1"
-        },
-        "x86_64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/cycnw4dnm2r9s2fri3sz69hl5laiqcym-python3.14-ipython-9.16.1",
-              "default": true
-            },
-            {
-              "name": "man",
-              "path": "/nix/store/j1sqri8i5ycxgwc7f854l5f87i3w3qp8-python3.14-ipython-9.16.1-man",
-              "default": true
-            },
-            {
-              "name": "dist",
-              "path": "/nix/store/nrbsdfpsxi2zs93lz26k86xs6g7203yi-python3.14-ipython-9.16.1-dist"
-            }
-          ],
-          "store_path": "/nix/store/cycnw4dnm2r9s2fri3sz69hl5laiqcym-python3.14-ipython-9.16.1"
-        }
-      }
-    },
-    "python@3.14": {
+    "python@3.15": {
       "last_modified": "2026-12-01T01:59:09Z",
       "plugin_version": "0.0.5",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#python3",
+      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#python315",
       "source": "devbox-search",
-      "version": "3.14.10",
+      "version": "3.15.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8300vahrrhky5gal8kxgxgaqjc1rwwpv-python3-3.14.10",
+              "path": "/nix/store/c06yyxp2r8sfc91c8hzhy18izwvfjj6d-python3-3.15.2",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8300vahrrhky5gal8kxgxgaqjc1rwwpv-python3-3.14.10"
+          "store_path": "/nix/store/c06yyxp2r8sfc91c8hzhy18izwvfjj6d-python3-3.15.2"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/01kb7mraj8vbb2cyi8vg0l58swpxsk8m-python3-3.14.10",
+              "path": "/nix/store/50knq1yy6zyrdrpahgpz23a50nla12h1-python3-3.15.2",
               "default": true
             },
             {
               "name": "debug",
-              "path": "/nix/store/q1rjwk0202zbdqh0048q3r22q4gziygm-python3-3.14.10-debug"
+              "path": "/nix/store/kaxjjx4qxpm1clkcyd6ph74s0cc6i5rg-python3-3.15.2-debug"
             }
           ],
-          "store_path": "/nix/store/01kb7mraj8vbb2cyi8vg0l58swpxsk8m-python3-3.14.10"
+          "store_path": "/nix/store/50knq1yy6zyrdrpahgpz23a50nla12h1-python3-3.15.2"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/b27pfnr0b9d0xqjfasrh6nr0lwpfp4zl-python3-3.14.10",
+              "path": "/nix/store/6bglzaziaa56qvxywccbds6n6crvr8kh-python3-3.15.2",
               "default": true
             },
             {
               "name": "debug",
-              "path": "/nix/store/gn96xfgilc999agb2j35d3infkisa7xb-python3-3.14.10-debug"
+              "path": "/nix/store/2dh14lz1w2f6ff4nbqhz159688ni99mm-python3-3.15.2-debug"
             }
           ],
-          "store_path": "/nix/store/b27pfnr0b9d0xqjfasrh6nr0lwpfp4zl-python3-3.14.10"
+          "store_path": "/nix/store/6bglzaziaa56qvxywccbds6n6crvr8kh-python3-3.15.2"
         }
       }
     },
