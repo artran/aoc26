@@ -2,7 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.23.0/.schema/devbox.schema.json",
   "packages": [
     "uv@0.13",
-    "python@3.15"
+    "python@3.14",
+    "python314Packages.ipython@latest"
   ],
   "shell": {
     "init_hook": [
@@ -10,7 +11,7 @@
     ],
     "scripts": {
       "test": [
-        "echo \"Error: no test specified\" && exit 1"
+        "uv run --locked --with pytest python -m pytest"
       ]
     }
   }

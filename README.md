@@ -49,4 +49,4 @@ solutions. It does not submit answers or poll the site. Stories, examples, and
 personal inputs are gitignored; keep them local per the
 [Advent of Code FAQ](https://adventofcode.com/2026/about#faq_copying).
 
-Run the offline tests with `uv run --locked python -m unittest discover -s tests`.
+Run the offline tests with `devbox run test`.
