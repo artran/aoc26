@@ -25,8 +25,8 @@ The command creates two Python stubs in `days/day02/`. Implement `solve()` in
 an example file to try it first:
 
 ```bash
-uv run python days/day02/part1.py days/day02/part1-example-01.txt
-uv run python days/day02/part1.py
+devbox run solve 2 1
+devbox run solve 2 1 path/to/sample-input.txt  # Relative to the project root
 ```
 
 Each `partN-example-XX.txt` is a preformatted block from that part's story, in
@@ -39,7 +39,7 @@ Submit Part 1 in your browser. Once the site unlocks Part 2 for your account:
 ```bash
 uv run python aoc.py 2 --part2
 open days/day02/part2.html
-uv run python days/day02/part2.py
+devbox run solve 2 2
 ```
 
 Use `--story-only` to fetch the story and examples without personal input
