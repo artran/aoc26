@@ -1,7 +1,6 @@
 import argparse
 from pathlib import Path
 
-
 _COLOURS = "roygbv"
 
 
